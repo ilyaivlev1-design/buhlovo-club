@@ -31,3 +31,5 @@
 
 Документация — [Telegram Mini Apps](https://core.telegram.org/bots/webapps) и [ограничения GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
+
+В версии 10 обязательны тестовый телефон, ник Telegram и отдельная отметка согласия. Кнопка «Демо-номер» подставляет тестовую пару. Уикенд, чан у дома и бонусы вынесены на главную. В разделе домов можно проверить пример запроса счёта. Отправки в отель в этой сборке нет.
